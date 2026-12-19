@@ -1,0 +1,4 @@
+variable,rows,observed,interpolated_train_le_1h,profile_filled,profile_filled_val_test,still_missing,removed_trailing_slots,series_end_local,gaps_le_1h,gaps_gt_1h
+flow_15min,5860,5657,82,121,33,0,96,2011-11-15 00:00:00,97,8
+speed_15min,5860,5657,82,121,33,0,96,2011-11-15 00:00:00,97,8
+occ_15min,5860,5657,82,121,33,0,96,2011-11-15 00:00:00,97,8

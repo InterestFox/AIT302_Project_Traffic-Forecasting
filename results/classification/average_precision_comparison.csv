@@ -1,0 +1,5 @@
+Method,Average Precision
+Class Prevalence (Random Reference),0.07322551662174304
+Persistence Baseline (Binary Score),0.740460139096145
+Current Speed Risk Score (Continuous),0.9093869371432192
+Fisher LDA Probability,0.9207224714157252

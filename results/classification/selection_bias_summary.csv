@@ -1,0 +1,7 @@
+split,Retained,Samples,Congested,Congested (%)
+test,Excluded (model_row=0),350,36.0,10.285714285714285
+test,Retained (model_row=1),2226,163.0,7.322551662174304
+train,Excluded (model_row=0),4124,475.0,11.517943743937924
+train,Retained (model_row=1),7943,457.0,5.75349364220068
+val,Excluded (model_row=0),450,88.0,19.555555555555557
+val,Retained (model_row=1),2142,91.0,4.248366013071895

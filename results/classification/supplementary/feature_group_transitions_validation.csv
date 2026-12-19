@@ -1,0 +1,21 @@
+Model,Group,N,Correct,Rate
+LDA-1,Stable non-congestion,2033,2033,1.0
+LDA-1,New congestion,12,0,0.0
+LDA-1,Recovery,18,2,0.1111111111111111
+LDA-1,Persistent congestion,79,78,0.9873417721518988
+LDA-2,Stable non-congestion,2033,2033,1.0
+LDA-2,New congestion,12,0,0.0
+LDA-2,Recovery,18,2,0.1111111111111111
+LDA-2,Persistent congestion,79,78,0.9873417721518988
+LDA-3,Stable non-congestion,2033,2033,1.0
+LDA-3,New congestion,12,0,0.0
+LDA-3,Recovery,18,5,0.2777777777777778
+LDA-3,Persistent congestion,79,74,0.9367088607594937
+LDA-4,Stable non-congestion,2033,2032,0.999508116084604
+LDA-4,New congestion,12,0,0.0
+LDA-4,Recovery,18,5,0.2777777777777778
+LDA-4,Persistent congestion,79,76,0.9620253164556962
+LDA-5,Stable non-congestion,2033,2033,1.0
+LDA-5,New congestion,12,0,0.0
+LDA-5,Recovery,18,7,0.3888888888888889
+LDA-5,Persistent congestion,79,75,0.9493670886075949

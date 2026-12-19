@@ -1,0 +1,6 @@
+step,rows
+5-min grid (15 Sep - 15 Nov),17868
+"targets: all 4 observed, same split",16955
+last-week value exists (drops first 7 days),14519
+all traffic features observed,12319
+all weather features observed  = final rows,12311

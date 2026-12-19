@@ -1,0 +1,5 @@
+split,model,MAE,RMSE,MAPE_%,R2,n,MAPE_n,n_features
+test,B1 Historical average,67.849,110.091,13.45,0.897,2226,2000,
+test,B2 Persistence,54.278,79.252,11.125,0.947,2226,2000,
+test,M2 MLR (full),39.121,59.538,7.523,0.97,2226,2000,31.0
+test,M3 MLR (enhanced),38.016,58.112,7.355,0.971,2226,2000,42.0

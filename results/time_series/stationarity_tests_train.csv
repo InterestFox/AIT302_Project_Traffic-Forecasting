@@ -1,0 +1,10 @@
+series,test,regression,statistic,p_value,p_value_bound,lags,n,critical_5pct,reject_null_5pct,null,input
+level,ADF,c,-16.5168853026,2.08133487563e-29,exact,31,4095,-2.86224606504,True,unit root,train gapfilled only
+level,ADF,ct,-16.5147704319,0,numerical_underflow,31,4095,-3.41156267626,True,unit root,train gapfilled only
+level,KPSS,c,0.00490425122391,0.1,greater_than_or_equal,39,4127,0.463,False,level stationarity,train gapfilled only
+difference_1,ADF,c,-12.7356971821,9.17121673364e-24,exact,28,4097,-2.86224572024,True,unit root,train gapfilled only
+difference_1,ADF,ct,-12.7338030996,3.06390499477e-20,exact,28,4097,-3.41156215236,True,unit root,train gapfilled only
+difference_1,KPSS,c,0.00714336842553,0.1,greater_than_or_equal,18,4126,0.463,False,level stationarity,train gapfilled only
+difference_96,ADF,c,-10.6501182307,4.68469464087e-19,exact,28,4002,-2.86226247888,True,unit root,train gapfilled only
+difference_96,ADF,ct,-10.6539921963,1.04634294273e-16,exact,28,4002,-3.41158761637,True,unit root,train gapfilled only
+difference_96,KPSS,c,0.0216534450418,0.1,greater_than_or_equal,36,4031,0.463,False,level stationarity,train gapfilled only

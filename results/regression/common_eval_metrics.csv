@@ -1,0 +1,17 @@
+split,eval_rows,model,missing_predictions,MAE,RMSE,MAPE_%,R2,n,MAPE_n
+val,eval_common,B1 Historical average,0,50.261,70.904,10.193,0.957,715,638
+val,eval_common,B2 Persistence,0,45.915,64.265,9.776,0.965,715,638
+val,eval_common,M1 MLR (calendar),0,45.506,65.259,9.137,0.964,715,638
+val,eval_common,M2 MLR (full),0,34.392,50.462,6.972,0.978,715,638
+val,eval_common_unscaled,B1 Historical average,0,49.429,70.132,10.157,0.959,618,544
+val,eval_common_unscaled,B2 Persistence,0,43.513,60.844,9.487,0.969,618,544
+val,eval_common_unscaled,M1 MLR (calendar),0,44.151,64.301,8.949,0.966,618,544
+val,eval_common_unscaled,M2 MLR (full),0,32.668,48.395,6.784,0.98,618,544
+test,eval_common,B1 Historical average,0,68.091,110.282,13.454,0.897,745,668
+test,eval_common,B2 Persistence,0,52.943,78.147,10.774,0.948,745,668
+test,eval_common,M1 MLR (calendar),0,51.697,78.939,10.26,0.947,745,668
+test,eval_common,M2 MLR (full),0,38.965,61.056,7.442,0.968,745,668
+test,eval_common_unscaled,B1 Historical average,0,67.857,112.075,13.549,0.893,618,553
+test,eval_common_unscaled,B2 Persistence,0,51.114,75.946,10.679,0.951,618,553
+test,eval_common_unscaled,M1 MLR (calendar),0,50.756,78.625,10.286,0.947,618,553
+test,eval_common_unscaled,M2 MLR (full),0,37.602,59.919,7.358,0.969,618,553

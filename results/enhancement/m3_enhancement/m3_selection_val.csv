@@ -1,0 +1,5 @@
+variant,n_features,adj_R2_train,AIC_train,MAE,RMSE,MAPE_%,R2,n,MAPE_n
+M2 MLR (full),31,0.977,85947.661,35.11,51.159,7.147,0.978,2142,1911
+M2 + day-type interactions,38,0.977,85869.855,34.533,50.542,6.974,0.978,2142,1911
+M2 + quadratic occupancy,35,0.977,85880.054,34.917,50.779,7.093,0.978,2142,1911
+M2 + interactions + quadratic,42,0.977,85810.003,34.431,50.312,6.952,0.978,2142,1911

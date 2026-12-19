@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "selection": "validation only. Rank flow by RMSE, then MAE, then ID. Test each family winner plus declared contrasts. Never optimise on test.",
+  "classification": "Prefer higher onset recall with FPR <= 1%, stable-free FPR <= 0.5%, MCC no more than .02 below C1, then MCC, F1, fewer FP, ID. Family diagnostic controls retained even if infeasible (rank by MCC then F1 in that case). C1 fallback for primary.",
+  "thresholds": [
+    0.001,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.95,
+    0.99
+  ],
+  "onset": [
+    0.001,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5
+  ],
+  "persistence": [
+    0.5,
+    0.8,
+    0.95,
+    0.99
+  ],
+  "shrink": [
+    0.001,
+    0.01,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "fpr": 0.01,
+  "stable_fpr": 0.005,
+  "mcc_loss": 0.02,
+  "probability": "Lowest Brier among C3/C4/C5/C6 with lower Brier and ECE than C1, AP >= C1 minus .01 and Brier wins on >=2 of 3 chronological validation blocks. Otherwise skip M5-4.",
+  "M6": "Equal three, both pairs and triple convex LS. Test equal, best fixed and four-scenario triple. Revert to global below minimum n.",
+  "min_scene": 60,
+  "M4": "Expanding 7-day blocks after 7 days of retained training history. AR(1:3), intercept, complete exact lags only. Zero correction on gaps. Carry known val errors across boundary. Refit AR on OOF train + forward val for test.",
+  "M5": "Current, C1 hard and soft OLS, gated enhanced soft OLS. As stability controls, validation-select shared Ridge penalty for each route, test best Ridge route plus all prespecified OLS contrasts.",
+  "ridge": [
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "lasso": [
+    0.01,
+    0.1,
+    1,
+    5
+  ],
+  "regularisation": "Supplementary best per M2 Ridge, M2 Lasso and M3 Ridge, independent of other results.",
+  "test_LDA": "Uniform and state threshold controls, one C3 ablation winner, one C4, C5 compact, one C6. Include probability winner for M5-4 if different. No test grid."
+}

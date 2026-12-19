@@ -1,0 +1,173 @@
+{
+  "selection_rule": "Lowest validation RMSE on eval_common; then MAE, parameter count, candidate ID. No test scores used.",
+  "models": {
+    "AR": {
+      "candidate": "AR_24_0_0_c",
+      "order": [
+        24,
+        0,
+        0
+      ],
+      "trend": "c",
+      "validation_RMSE": 61.12458062983323,
+      "validation_MAE": 42.68654711400585,
+      "validation_n": 715,
+      "train_fit": {
+        "order": [
+          24,
+          0,
+          0
+        ],
+        "trend": "c",
+        "scale": 1000.0,
+        "parameter_names": [
+          "intercept",
+          "ar.L1",
+          "ar.L2",
+          "ar.L3",
+          "ar.L4",
+          "ar.L5",
+          "ar.L6",
+          "ar.L7",
+          "ar.L8",
+          "ar.L9",
+          "ar.L10",
+          "ar.L11",
+          "ar.L12",
+          "ar.L13",
+          "ar.L14",
+          "ar.L15",
+          "ar.L16",
+          "ar.L17",
+          "ar.L18",
+          "ar.L19",
+          "ar.L20",
+          "ar.L21",
+          "ar.L22",
+          "ar.L23",
+          "ar.L24",
+          "sigma2"
+        ],
+        "parameters": [
+          0.047677906896816336,
+          0.8816531260075893,
+          0.03770446803095111,
+          0.09504075648391226,
+          0.02752005901199647,
+          -0.10894344454734117,
+          0.003810455039693507,
+          0.03235580117277161,
+          0.0667869761960313,
+          -0.006195807604169918,
+          -0.06105111366954766,
+          0.008644857707381274,
+          0.03625119773581999,
+          -0.025163322703612923,
+          -0.029978253344868307,
+          0.017677124055404426,
+          0.022400781716655646,
+          -0.01846318588208424,
+          -0.022147842447143858,
+          0.01461587092487807,
+          0.015843266175113554,
+          -0.019270789230860598,
+          -0.0150386084257504,
+          -0.011418616056551534,
+          -0.020616060030490088,
+          0.005547035955803355
+        ],
+        "n_grid": 4127,
+        "n_observed": 3957,
+        "AIC": -9205.55284965623,
+        "BIC": -9041.094892882662,
+        "loglikelihood": 4628.776424828115,
+        "min_AR_root_abs": 1.012814536980381,
+        "min_MA_root_abs": null,
+        "converged": true,
+        "fit_log": {
+          "attempts": [
+            {
+              "method": "lbfgs",
+              "maxiter": 300,
+              "converged": true
+            }
+          ],
+          "warnings": []
+        }
+      }
+    },
+    "ARIMA": {
+      "candidate": "ARIMA_8_0_2_c",
+      "order": [
+        8,
+        0,
+        2
+      ],
+      "trend": "c",
+      "validation_RMSE": 60.788387253505135,
+      "validation_MAE": 43.42986710647076,
+      "validation_n": 715,
+      "train_fit": {
+        "order": [
+          8,
+          0,
+          2
+        ],
+        "trend": "c",
+        "scale": 1000.0,
+        "parameter_names": [
+          "intercept",
+          "ar.L1",
+          "ar.L2",
+          "ar.L3",
+          "ar.L4",
+          "ar.L5",
+          "ar.L6",
+          "ar.L7",
+          "ar.L8",
+          "ma.L1",
+          "ma.L2",
+          "sigma2"
+        ],
+        "parameters": [
+          0.0068331395565049465,
+          0.84143550413472,
+          1.0125198071505472,
+          -0.7439674051456251,
+          0.025163590230229436,
+          -0.19266846205267735,
+          0.014150651520790966,
+          0.09675684060493642,
+          -0.06456750475387191,
+          0.025983165251706408,
+          -0.9707341499855884,
+          0.005499549017168181
+        ],
+        "n_grid": 4127,
+        "n_observed": 3957,
+        "AIC": -9269.356868866511,
+        "BIC": -9193.45319650948,
+        "loglikelihood": 4646.6784344332555,
+        "min_AR_root_abs": 1.0042307111098685,
+        "min_MA_root_abs": 1.0016671246304467,
+        "converged": true,
+        "fit_log": {
+          "attempts": [
+            {
+              "method": "lbfgs",
+              "maxiter": 300,
+              "converged": true
+            }
+          ],
+          "warnings": []
+        }
+      }
+    }
+  },
+  "data_sha256": {
+    "common_evaluation_dataset.csv": "09d139067c591729c975c7eef0f3a343353c507b287977c3831bfd45aa763ef2",
+    "shared_dataset_5min.csv": "a94330a5a5a5df3073c12825a7c582b74ef8d6d67f372a0494a94a5b818becb9",
+    "station1047_flow_15min.csv": "7f0bfa1c79b0ec97dd1e1c9689e888078782cd54a61c8856eb0c4bbb39e3ef03",
+    "station1047_flow_15min_gapfilled.csv": "bf864caaf56a9274209c8e33f3306709f7806423c9da62a60abfe109f82001d3"
+  }
+}

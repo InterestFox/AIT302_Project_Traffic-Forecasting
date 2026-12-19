@@ -1,0 +1,18 @@
+{
+  "model": "M2 MLR (full)",
+  "n_train_val": 10085,
+  "R2_train_val": 0.9772,
+  "adj_R2_train_val": 0.9771,
+  "F_stat": 13184.8669,
+  "F_pvalue": 0.0,
+  "durbin_watson_train": 0.7252,
+  "breusch_pagan_LM": 2164.8123,
+  "breusch_pagan_p": 0.0,
+  "jarque_bera": 11231.8457,
+  "jarque_bera_p": 0.0,
+  "residual_skew": -0.125,
+  "residual_kurtosis": 8.164,
+  "test_residual_mean": 1.1849,
+  "test_residual_std": 59.5261,
+  "durbin_watson_test": 0.6638
+}

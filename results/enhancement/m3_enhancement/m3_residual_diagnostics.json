@@ -1,0 +1,19 @@
+{
+  "model": "M3 MLR (enhanced)",
+  "n_train_val": 10085,
+  "R2_train_val": 0.9777,
+  "adj_R2_train_val": 0.9776,
+  "F_stat": 11026.1733,
+  "F_pvalue": 0.0,
+  "durbin_watson_train": 0.7404,
+  "breusch_pagan_LM": 2436.3767,
+  "breusch_pagan_p": 0.0,
+  "jarque_bera": 10697.7251,
+  "jarque_bera_p": 0.0,
+  "residual_skew": -0.0946,
+  "residual_kurtosis": 8.0421,
+  "test_residual_mean": 0.7436,
+  "test_residual_std": 58.1077,
+  "durbin_watson_test": 0.7115,
+  "selected_enhancement": "M2 + interactions + quadratic"
+}

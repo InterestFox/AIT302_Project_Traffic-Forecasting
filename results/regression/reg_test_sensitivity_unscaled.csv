@@ -1,0 +1,9 @@
+subset,model,MAE,RMSE,MAPE_%,R2,n,MAPE_n
+all test rows,B1 Historical average,67.849,110.091,13.45,0.897,2226,2000
+targets without ratio-scaled counts,B1 Historical average,67.707,111.685,13.416,0.894,1836,1651
+all test rows,B2 Persistence,54.278,79.252,11.125,0.947,2226,2000
+targets without ratio-scaled counts,B2 Persistence,53.029,77.838,11.089,0.948,1836,1651
+all test rows,M1 MLR (calendar),51.343,78.031,10.187,0.948,2226,2000
+targets without ratio-scaled counts,M1 MLR (calendar),50.743,77.998,10.174,0.948,1836,1651
+all test rows,M2 MLR (full),39.121,59.538,7.523,0.97,2226,2000
+targets without ratio-scaled counts,M2 MLR (full),38.305,58.895,7.498,0.97,1836,1651

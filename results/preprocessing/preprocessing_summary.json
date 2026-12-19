@@ -1,0 +1,30 @@
+{
+  "version": "v3 (audit revision)",
+  "settings": {
+    "HAMPEL_MODE": "trailing",
+    "HAMPEL_TRAIL_POINTS": 7,
+    "HAMPEL_NSIGMA": 5.0,
+    "VOL0_OCC_POS_INVALID": false,
+    "MIN_VALID_READINGS": 10
+  },
+  "gap_diagnostics": {
+    "grid_intervals": 17868,
+    "expected_intervals_62_days_plus_DST_hour": 17868,
+    "target_missing_intervals": 578,
+    "target_missing_pct": 3.23,
+    "number_of_gaps": 27,
+    "gaps_le_15min": 16,
+    "gaps_gt_15min": 11,
+    "longest_gap_hours": 24.0
+  },
+  "rows_total": 17868,
+  "rows_model": 12311,
+  "n_features": 39,
+  "spikes_removed": {
+    "up_vol": 113,
+    "tgt_vol": 110,
+    "down_vol": 300
+  },
+  "incidents_used": 76,
+  "congested_share_next15": 0.0578
+}

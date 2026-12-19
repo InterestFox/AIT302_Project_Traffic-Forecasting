@@ -1,0 +1,19 @@
+{
+  "source_files_unchanged": true,
+  "source_file_count": 49,
+  "ap_check": {
+    "Fisher LDA": {
+      "stored": 0.9207224714157252,
+      "recomputed": 0.9207224714157252
+    },
+    "Current speed": {
+      "stored": 0.9093869371432192,
+      "recomputed": 0.9093869371432192
+    }
+  },
+  "projection_source": "Original LD1 PNGs, not recomputed",
+  "output_canvas_pixels": [
+    3600,
+    1170
+  ]
+}

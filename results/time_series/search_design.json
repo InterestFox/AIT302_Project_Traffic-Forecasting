@@ -1,0 +1,37 @@
+{
+  "selection_rule": "Lowest validation RMSE on eval_common; then MAE, parameter count, candidate ID. No test scores used.",
+  "input": "raw unfilled flow",
+  "AR_orders": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "ARIMA_p": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "ARIMA_d": [
+    0,
+    1
+  ],
+  "ARIMA_q": [
+    1,
+    2
+  ],
+  "d0_trend": "constant intercept",
+  "d1_trend": "none (no drift)",
+  "exclude_ARIMA_q0": "Keep AR and ARIMA candidate families distinct.",
+  "test_used_for_selection": false,
+  "scale": 1000.0
+}

@@ -1,0 +1,22 @@
+segment,n,model,MAE,RMSE,MAPE_%,R2,MAPE_n
+Weekday AM peak (6-9h),144,B2 Persistence,154.18,182.4,18.58,-0.74,144
+Weekday AM peak (6-9h),144,M1 MLR (calendar),88.61,113.17,11.04,0.33,144
+Weekday AM peak (6-9h),144,M2 MLR (full),101.4,123.84,12.45,0.2,144
+Weekday PM peak (15-19h),187,B2 Persistence,102.54,129.89,12.8,0.32,187
+Weekday PM peak (15-19h),187,M1 MLR (calendar),99.8,128.21,12.6,0.34,187
+Weekday PM peak (15-19h),187,M2 MLR (full),79.32,99.42,9.85,0.6,187
+Weekday off-peak,851,B2 Persistence,40.35,53.45,10.5,0.98,725
+Weekday off-peak,851,M1 MLR (calendar),29.13,39.18,6.92,0.99,725
+Weekday off-peak,851,M2 MLR (full),24.7,33.38,5.96,0.99,725
+Weekend / holiday,1044,B2 Persistence,43.21,58.76,10.14,0.97,944
+Weekend / holiday,1044,M1 MLR (calendar),55.63,83.79,12.09,0.94,944
+Weekend / holiday,1044,M2 MLR (full),35.09,52.57,7.51,0.98,944
+Congested next 15 min,163,B2 Persistence,112.16,149.27,14.29,-0.15,163
+Congested next 15 min,163,M1 MLR (calendar),110.51,137.0,14.55,0.03,163
+Congested next 15 min,163,M2 MLR (full),94.83,121.86,12.04,0.23,163
+Incident active,112,B2 Persistence,58.37,82.22,7.64,0.82,112
+Incident active,112,M1 MLR (calendar),52.85,67.67,6.47,0.88,112
+Incident active,112,M2 MLR (full),48.44,63.35,5.87,0.89,112
+Raining,275,B2 Persistence,48.25,70.59,9.65,0.96,238
+Raining,275,M1 MLR (calendar),53.79,72.86,9.41,0.96,238
+Raining,275,M2 MLR (full),40.01,58.66,7.04,0.97,238

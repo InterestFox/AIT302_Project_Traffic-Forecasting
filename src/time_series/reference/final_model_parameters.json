@@ -1,0 +1,170 @@
+{
+  "AR": {
+    "order": [
+      24,
+      0,
+      0
+    ],
+    "trend": "c",
+    "scale": 1000.0,
+    "parameter_names": [
+      "intercept",
+      "ar.L1",
+      "ar.L2",
+      "ar.L3",
+      "ar.L4",
+      "ar.L5",
+      "ar.L6",
+      "ar.L7",
+      "ar.L8",
+      "ar.L9",
+      "ar.L10",
+      "ar.L11",
+      "ar.L12",
+      "ar.L13",
+      "ar.L14",
+      "ar.L15",
+      "ar.L16",
+      "ar.L17",
+      "ar.L18",
+      "ar.L19",
+      "ar.L20",
+      "ar.L21",
+      "ar.L22",
+      "ar.L23",
+      "ar.L24",
+      "sigma2"
+    ],
+    "parameters": [
+      0.04754334385806336,
+      0.8866339569220485,
+      0.03869722548311314,
+      0.06871237194942618,
+      0.05544625004187921,
+      -0.11616046024327192,
+      0.0012878606974311107,
+      0.02835199262569211,
+      0.06882887513177163,
+      0.004463382627179846,
+      -0.06286827129930682,
+      0.01046153764185719,
+      0.027121090618589274,
+      -0.023165492192443564,
+      -0.031099486871136898,
+      0.019232189487114002,
+      0.022470686937099516,
+      -0.014495102802488554,
+      -0.02877161771720554,
+      0.01891818703009345,
+      0.015264883102117224,
+      -0.02030624630415351,
+      -0.015999024474424292,
+      -0.004871328377032958,
+      -0.02622602375543874,
+      0.005440192064033521
+    ],
+    "n_grid": 4991,
+    "n_observed": 4804,
+    "AIC": -11284.441593656868,
+    "BIC": -11115.041412850658,
+    "loglikelihood": 5668.220796828434,
+    "min_AR_root_abs": 1.0125354476249218,
+    "min_MA_root_abs": null,
+    "converged": true,
+    "fit_log": {
+      "train": {
+        "attempts": [
+          {
+            "method": "lbfgs",
+            "maxiter": 300,
+            "converged": true
+          }
+        ],
+        "warnings": []
+      },
+      "final": {
+        "attempts": [
+          {
+            "method": "lbfgs",
+            "maxiter": 300,
+            "converged": true
+          }
+        ],
+        "warnings": []
+      }
+    },
+    "fit_split": "train+val",
+    "test_parameters_frozen": true,
+    "missing_policy": "Kalman prediction-only update at NaNs"
+  },
+  "ARIMA": {
+    "order": [
+      8,
+      0,
+      2
+    ],
+    "trend": "c",
+    "scale": 1000.0,
+    "parameter_names": [
+      "intercept",
+      "ar.L1",
+      "ar.L2",
+      "ar.L3",
+      "ar.L4",
+      "ar.L5",
+      "ar.L6",
+      "ar.L7",
+      "ar.L8",
+      "ma.L1",
+      "ma.L2",
+      "sigma2"
+    ],
+    "parameters": [
+      0.006911124990611942,
+      0.8464641269822479,
+      1.0131737756950303,
+      -0.7749011382145918,
+      0.05198742092629617,
+      -0.17601218201885985,
+      -0.010629317783973927,
+      0.10472661750277681,
+      -0.06616099351332325,
+      0.023601101573997196,
+      -0.9667693117723088,
+      0.005410759566063017
+    ],
+    "n_grid": 4991,
+    "n_observed": 4804,
+    "AIC": -11343.711394579137,
+    "BIC": -11265.526695745502,
+    "loglikelihood": 5683.8556972895685,
+    "min_AR_root_abs": 1.0036403124142557,
+    "min_MA_root_abs": 1.0049083340206837,
+    "converged": true,
+    "fit_log": {
+      "train": {
+        "attempts": [
+          {
+            "method": "lbfgs",
+            "maxiter": 300,
+            "converged": true
+          }
+        ],
+        "warnings": []
+      },
+      "final": {
+        "attempts": [
+          {
+            "method": "lbfgs",
+            "maxiter": 300,
+            "converged": true
+          }
+        ],
+        "warnings": []
+      }
+    },
+    "fit_split": "train+val",
+    "test_parameters_frozen": true,
+    "missing_policy": "Kalman prediction-only update at NaNs"
+  }
+}

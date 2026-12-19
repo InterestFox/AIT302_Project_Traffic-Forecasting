@@ -1,0 +1,12 @@
+rule,records,pct,action
+"Duplicate (detector, timestamp)",0,0.0,dropped
+Missing volume (NaN),26730,1.144,kept as missing
+Missing occupancy (NaN),26730,1.144,kept as missing
+Missing volume OR occupancy (NaN),26730,1.144,kept as missing
+Volume < 0 or > 20 veh/20s,11,0.0,"set volume, occ, speed = NaN"
+"Occupancy outside [0, 100] %",0,0.0,"set volume, occ, speed = NaN"
+"Stuck detector (vol = 0, occ >= 95%)",101,0.004,"set volume, occ, speed = NaN"
+Potential anomaly: vol = 0 but 0 < occ < 95% (vehicle over loop across 20-s boundary / stopped),3179,0.136,"kept as valid, flagged (suspect)"
+Speed > 100 mph,955,0.041,set speed = NaN
+Speed = 0 while vehicles detected,5237,0.224,set speed = NaN
+TOTAL raw 20-s records,2335860,100.0,

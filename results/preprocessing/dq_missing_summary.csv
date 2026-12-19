@@ -1,0 +1,10 @@
+variable,missing_after_cleaning,spikes_removed,missing_total,pct_missing
+up_vol,575,113,688,3.85
+up_occ,575,0,575,3.22
+up_speed,585,0,585,3.27
+tgt_vol,578,110,688,3.85
+tgt_occ,578,0,578,3.23
+tgt_speed,578,0,578,3.23
+down_vol,1032,300,1332,7.45
+down_occ,1032,0,1032,5.78
+down_speed,1032,0,1032,5.78

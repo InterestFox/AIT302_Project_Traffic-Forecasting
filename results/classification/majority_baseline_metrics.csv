@@ -1,0 +1,2 @@
+Model,Split,Samples,Accuracy,Precision,Recall,F1-score,Balanced Accuracy,Average Precision,MCC,ROC-AUC
+Majority Class Baseline,test,2226,0.926774483378257,0.0,0.0,0.0,0.5,0.07322551662174304,0.0,0.5

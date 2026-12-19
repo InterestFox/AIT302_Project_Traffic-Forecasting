@@ -1,0 +1,17 @@
+{
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "checks": [
+    "test_availability",
+    "test_every_candidate",
+    "test_feature_history",
+    "test_figures_and_tables",
+    "test_final_delivery",
+    "test_gates_without_future_labels",
+    "test_origins_and_splits",
+    "test_sources",
+    "test_weights_validation_only"
+  ]
+}

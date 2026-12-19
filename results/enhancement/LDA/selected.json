@@ -1,0 +1,146 @@
+{
+  "primary": "C6-Local",
+  "probability": "C4-0.25",
+  "models": {
+    "C2-U-0.01": {
+      "fields": [
+        "flow_t0",
+        "flow_lag1",
+        "flow_lag2",
+        "flow_prev15",
+        "flow_last60_avg15",
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "occ_last15",
+        "up_flow_last15",
+        "up_speed_t0",
+        "up_occ_t0",
+        "down_flow_last15",
+        "down_speed_t0",
+        "down_occ_t0",
+        "tod_sin1",
+        "tod_cos1",
+        "dow",
+        "is_holiday",
+        "is_rain"
+      ],
+      "thresholds": [
+        0.01,
+        0.01
+      ]
+    },
+    "C2-S-0.005-0.95": {
+      "fields": [
+        "flow_t0",
+        "flow_lag1",
+        "flow_lag2",
+        "flow_prev15",
+        "flow_last60_avg15",
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "occ_last15",
+        "up_flow_last15",
+        "up_speed_t0",
+        "up_occ_t0",
+        "down_flow_last15",
+        "down_speed_t0",
+        "down_occ_t0",
+        "tod_sin1",
+        "tod_cos1",
+        "dow",
+        "is_holiday",
+        "is_rain"
+      ],
+      "thresholds": [
+        0.005,
+        0.95
+      ]
+    },
+    "C3-Both": {
+      "fields": [
+        "flow_t0",
+        "flow_lag1",
+        "flow_lag2",
+        "flow_prev15",
+        "flow_last60_avg15",
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "occ_last15",
+        "up_flow_last15",
+        "up_speed_t0",
+        "up_occ_t0",
+        "down_flow_last15",
+        "down_speed_t0",
+        "down_occ_t0",
+        "tod_sin1",
+        "tod_cos1",
+        "dow",
+        "is_holiday",
+        "is_rain",
+        "dv15",
+        "dv30",
+        "accel",
+        "sd30",
+        "docc15",
+        "up_dv15",
+        "down_dv15",
+        "shock_gap",
+        "speed_occ"
+      ],
+      "conditional": false
+    },
+    "C4-0.25": {
+      "fields": [
+        "flow_t0",
+        "flow_lag1",
+        "flow_lag2",
+        "flow_prev15",
+        "flow_last60_avg15",
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "occ_last15",
+        "up_flow_last15",
+        "up_speed_t0",
+        "up_occ_t0",
+        "down_flow_last15",
+        "down_speed_t0",
+        "down_occ_t0",
+        "tod_sin1",
+        "tod_cos1",
+        "dow",
+        "is_holiday",
+        "is_rain"
+      ],
+      "lambda": 0.25
+    },
+    "C5": {
+      "fields": [
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "up_speed_t0",
+        "down_speed_t0",
+        "flow_t0"
+      ],
+      "conditional": true
+    },
+    "C6-Local": {
+      "fields": [
+        "speed_t0",
+        "speed_last15",
+        "occ_t0",
+        "up_speed_t0",
+        "down_speed_t0",
+        "flow_t0",
+        "dv15",
+        "sd30",
+        "down_dv15"
+      ],
+      "conditional": true
+    }
+  }
+}

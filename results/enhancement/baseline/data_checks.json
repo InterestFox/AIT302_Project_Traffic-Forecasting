@@ -1,0 +1,23 @@
+{
+  "shared_shape": [
+    17868,
+    77
+  ],
+  "retained": {
+    "test": 2226,
+    "train": 7943,
+    "val": 2142
+  },
+  "common": {
+    "test": 745,
+    "train": 2662,
+    "val": 715
+  },
+  "raw15": 5956,
+  "filled15": 5860,
+  "naive_end_mismatches": 3,
+  "utc_grid": true,
+  "target_checks": true,
+  "split_purge": true,
+  "station": 1047
+}

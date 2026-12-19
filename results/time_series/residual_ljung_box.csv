@@ -1,0 +1,19 @@
+model,split,lag,n_contiguous,LB_stat,p_value,note
+AR,train,1,296,15.662898010908297,7.569457831635615e-05,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,train,4,296,37.40742769774008,1.4846646774294324e-07,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,train,12,296,47.10557005428527,4.4694578048795175e-06,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,train,24,296,54.707429438051584,0.0003427411219720824,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,train,96,296,104.47959125808894,0.26023823246530464,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,test,1,176,5.259757694332723,0.021824057001276948,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,test,4,176,15.87095640813686,0.00319730012394549,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,test,12,176,25.536445716612924,0.012475688248246054,Descriptive test on longest contiguous observed segment; model_df=0.
+AR,test,24,176,32.76093698708731,0.1092189962168306,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,train,1,296,15.786322295090295,7.091330529697103e-05,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,train,4,296,36.02462775362007,2.8601344727454224e-07,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,train,12,296,50.70927352161722,1.0481951306543701e-06,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,train,24,296,63.704510672710235,1.8815895082630968e-05,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,train,96,296,126.03333879502897,0.02156665592354628,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,test,1,176,5.384713076414494,0.02031392844047983,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,test,4,176,15.063525810584201,0.004571257746234134,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,test,12,176,34.294528133274376,0.0006060319984303414,Descriptive test on longest contiguous observed segment; model_df=0.
+ARIMA,test,24,176,44.9769039239216,0.005861790547866718,Descriptive test on longest contiguous observed segment; model_df=0.

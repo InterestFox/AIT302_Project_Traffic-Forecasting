@@ -1,0 +1,5 @@
+transition_type,Samples,Correct,Recall / Accuracy Within Group
+Congested -> Congested,137,134,0.9781021897810219
+Congested -> Non-Congested,21,4,0.19047619047619047
+Non-Congested -> Congested,26,2,0.07692307692307693
+Non-Congested -> Non-Congested,2042,2042,1.0

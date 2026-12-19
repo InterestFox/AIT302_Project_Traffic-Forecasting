@@ -1,0 +1,1690 @@
+{
+  "C1": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ]
+  },
+  "C2-U-0.001": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.001,
+      0.001
+    ]
+  },
+  "C2-U-0.005": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.005,
+      0.005
+    ]
+  },
+  "C2-U-0.01": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.01,
+      0.01
+    ]
+  },
+  "C2-U-0.025": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.025,
+      0.025
+    ]
+  },
+  "C2-U-0.05": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.05,
+      0.05
+    ]
+  },
+  "C2-U-0.1": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.1,
+      0.1
+    ]
+  },
+  "C2-U-0.2": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.2,
+      0.2
+    ]
+  },
+  "C2-U-0.35": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.35,
+      0.35
+    ]
+  },
+  "C2-U-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.5,
+      0.5
+    ]
+  },
+  "C2-U-0.65": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.65,
+      0.65
+    ]
+  },
+  "C2-U-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.8,
+      0.8
+    ]
+  },
+  "C2-U-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.95,
+      0.95
+    ]
+  },
+  "C2-U-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.99,
+      0.99
+    ]
+  },
+  "C2-S-0.001-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.001,
+      0.5
+    ]
+  },
+  "C2-S-0.001-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.001,
+      0.8
+    ]
+  },
+  "C2-S-0.001-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.001,
+      0.95
+    ]
+  },
+  "C2-S-0.001-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.001,
+      0.99
+    ]
+  },
+  "C2-S-0.005-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.005,
+      0.5
+    ]
+  },
+  "C2-S-0.005-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.005,
+      0.8
+    ]
+  },
+  "C2-S-0.005-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.005,
+      0.95
+    ]
+  },
+  "C2-S-0.005-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.005,
+      0.99
+    ]
+  },
+  "C2-S-0.01-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.01,
+      0.5
+    ]
+  },
+  "C2-S-0.01-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.01,
+      0.8
+    ]
+  },
+  "C2-S-0.01-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.01,
+      0.95
+    ]
+  },
+  "C2-S-0.01-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.01,
+      0.99
+    ]
+  },
+  "C2-S-0.025-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.025,
+      0.5
+    ]
+  },
+  "C2-S-0.025-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.025,
+      0.8
+    ]
+  },
+  "C2-S-0.025-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.025,
+      0.95
+    ]
+  },
+  "C2-S-0.025-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.025,
+      0.99
+    ]
+  },
+  "C2-S-0.05-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.05,
+      0.5
+    ]
+  },
+  "C2-S-0.05-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.05,
+      0.8
+    ]
+  },
+  "C2-S-0.05-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.05,
+      0.95
+    ]
+  },
+  "C2-S-0.05-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.05,
+      0.99
+    ]
+  },
+  "C2-S-0.1-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.1,
+      0.5
+    ]
+  },
+  "C2-S-0.1-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.1,
+      0.8
+    ]
+  },
+  "C2-S-0.1-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.1,
+      0.95
+    ]
+  },
+  "C2-S-0.1-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.1,
+      0.99
+    ]
+  },
+  "C2-S-0.2-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.2,
+      0.5
+    ]
+  },
+  "C2-S-0.2-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.2,
+      0.8
+    ]
+  },
+  "C2-S-0.2-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.2,
+      0.95
+    ]
+  },
+  "C2-S-0.2-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.2,
+      0.99
+    ]
+  },
+  "C2-S-0.35-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.35,
+      0.5
+    ]
+  },
+  "C2-S-0.35-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.35,
+      0.8
+    ]
+  },
+  "C2-S-0.35-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.35,
+      0.95
+    ]
+  },
+  "C2-S-0.35-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.35,
+      0.99
+    ]
+  },
+  "C2-S-0.5-0.5": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.5,
+      0.5
+    ]
+  },
+  "C2-S-0.5-0.8": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.5,
+      0.8
+    ]
+  },
+  "C2-S-0.5-0.95": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.5,
+      0.95
+    ]
+  },
+  "C2-S-0.5-0.99": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "thresholds": [
+      0.5,
+      0.99
+    ]
+  },
+  "C3-Time": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain",
+      "dv15",
+      "dv30",
+      "accel",
+      "sd30",
+      "docc15"
+    ],
+    "conditional": false
+  },
+  "C3-Space": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain",
+      "up_dv15",
+      "down_dv15",
+      "shock_gap",
+      "speed_occ"
+    ],
+    "conditional": false
+  },
+  "C3-Both": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain",
+      "dv15",
+      "dv30",
+      "accel",
+      "sd30",
+      "docc15",
+      "up_dv15",
+      "down_dv15",
+      "shock_gap",
+      "speed_occ"
+    ],
+    "conditional": false
+  },
+  "C5": {
+    "fields": [
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "up_speed_t0",
+      "down_speed_t0",
+      "flow_t0"
+    ],
+    "conditional": true
+  },
+  "C6-Local": {
+    "fields": [
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "up_speed_t0",
+      "down_speed_t0",
+      "flow_t0",
+      "dv15",
+      "sd30",
+      "down_dv15"
+    ],
+    "conditional": true
+  },
+  "C4-0.001": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "lambda": 0.001
+  },
+  "C4-0.01": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "lambda": 0.01
+  },
+  "C4-0.05": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "lambda": 0.05
+  },
+  "C4-0.1": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "lambda": 0.1
+  },
+  "C4-0.25": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain"
+    ],
+    "lambda": 0.25
+  },
+  "C6-Shrink": {
+    "fields": [
+      "flow_t0",
+      "flow_lag1",
+      "flow_lag2",
+      "flow_prev15",
+      "flow_last60_avg15",
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "occ_last15",
+      "up_flow_last15",
+      "up_speed_t0",
+      "up_occ_t0",
+      "down_flow_last15",
+      "down_speed_t0",
+      "down_occ_t0",
+      "tod_sin1",
+      "tod_cos1",
+      "dow",
+      "is_holiday",
+      "is_rain",
+      "dv15",
+      "dv30",
+      "accel",
+      "sd30",
+      "docc15",
+      "up_dv15",
+      "down_dv15",
+      "shock_gap",
+      "speed_occ"
+    ],
+    "lambda": 0.25
+  },
+  "C6-Threshold": {
+    "fields": [
+      "speed_t0",
+      "speed_last15",
+      "occ_t0",
+      "up_speed_t0",
+      "down_speed_t0",
+      "flow_t0"
+    ],
+    "conditional": true,
+    "thresholds": [
+      0.005,
+      0.95
+    ]
+  }
+}

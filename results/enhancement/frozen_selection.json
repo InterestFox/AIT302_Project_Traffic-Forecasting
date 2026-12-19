@@ -1,0 +1,355 @@
+{
+  "source": {
+    "config.py": "f6706dcb08fe2c91fe08f0f3afa55b02b86a3e69f1c15dfc9966506e9a15f205",
+    "data/processed/common_evaluation_dataset.csv": "b318dc904e792fe802248bc632b76522c1c67c0dbdfb2ee28b4045443eccd769",
+    "data/processed/shared_dataset_5min.csv": "79606402225bf5e6cbe9d12b80de7a0639cd13738c6098ba51eab12d6edf72c1",
+    "data/processed/station1047_flow_15min.csv": "1646b23a5ad8c191110fcd429de20d94ad1bbeccb4d6bf7856883c2251646d66",
+    "data/processed/station1047_flow_15min_gapfilled.csv": "2edc471810b3a11d5b2294803b71d0fdfd1c3c05733e36d5db74a4356dfa65df",
+    "main.py": "81801dbf8da6184761fe6e0eae37b5807319a2b02864c73df876ea1ef9e254d5",
+    "requirements.txt": "cdefdfcc9a1b9c2d8268d2ceb9351770dbbec18bcbd3aae86fb85940cd123f70",
+    "results/classification/average_precision_comparison.csv": "d70af9b5c1d40fed7b5223c7b0f3b7167481e3d8e9ae03db217a0f49d073d227",
+    "results/classification/baseline_comparison.csv": "464ba9917cc7c097703b48ee72b4056e6b398091e9815f4d4f8dd8e357850825",
+    "results/classification/class_distribution.csv": "a563f8b5f00506d5b32061185e6b484e8b50753b58cefe002285262d68acfd00",
+    "results/classification/congestion_transition_summary.csv": "d54c1d1eb99c406e96e5988a9ae7fd7fde661ce5e2cb2714b76e32a538939741",
+    "results/classification/feature_correlation.csv": "effb66ef20b72d5e2cb54db67c86fb3a2456c92c298697135abe2f3d1d63fff6",
+    "results/classification/future_congested_subgroup_recall.csv": "2e9342e66a5583ef9aeca6fd63dc5cd565abaeac8108968adef11e6a3b53dcfe",
+    "results/classification/lda_class_priors.csv": "d252a7655e62774cf8ca033c3a0117d8324612609a6486bb2da4412180ce4ba6",
+    "results/classification/lda_coefficients.csv": "665c5e54a08684363e17693ee6cfec55f30b039437ffa201f752ee22f949a0da",
+    "results/classification/lda_intercept.csv": "afdaa24a4ad5cce1701f9c8abf596f7d022ad2f04ac923b853211274a5097a6e",
+    "results/classification/lda_metrics_summary.csv": "e4028048a14d581a3cf4a2c813417994b1a71e864f5667556f40cdda737a31e6",
+    "results/classification/majority_baseline_metrics.csv": "2d31abbe41c9fb8e6cea072d796d0bec7e577040864bc4b42062ad2c4c6a1e5a",
+    "results/classification/persistence_confusion_matrix.csv": "c09b042a32817ffe8c3e6a3d29a0b7730948ea44230b00ee003c6defc0736a67",
+    "results/classification/selected_features.csv": "638a6cc0051a477647986a0467dedfb97a24036600045dcce9249cad5343cedd",
+    "results/classification/selection_bias_summary.csv": "1a85ef2e2a6a1fe42999db6ed4ff004c41309e63f552b0c65a1cef8b0e1b7901",
+    "results/classification/speed_summary.csv": "762784bb695e1df30c0637ea6394e69d095cac0a3fd4da7e9ee283da9ed1c464",
+    "results/classification/test_classification_report.csv": "3c99fdf8b909b268a0a8cfada0330ff247636ee9b32ddb805b3ceeb4cbfd0d9b",
+    "results/classification/test_confusion_matrix.csv": "7166bfb7c84748ed0aecf6cdd3507c5484014f16dbfa140060e542f00221ec0a",
+    "results/classification/test_false_negatives.csv": "7d6d37613434c99afbad247492db683058679ac5947324ae8bf692bbf7756d68",
+    "results/classification/test_metrics.csv": "56c922579d831b4d4583b4479b66a3786361eac45f36a3e6537e3fa4a49b9e27",
+    "results/classification/test_normalized_confusion_matrix.csv": "fb7ab69d9d72092252fd653c39fff20608a749086b61c74931be8d5f90d4c780",
+    "results/classification/test_predictions.csv": "494b62e6988af2e8bcc25270f28985101cfdb622f6a378eba346d849441a31c8",
+    "results/classification/test_transition_predictions.csv": "985a35ca2136d834e35cf2471c59d606b03092ad96d99a5c4e190c063cded6d8",
+    "results/classification/validation_classification_report.csv": "438ef44c95ef7cc949923c9429181b8190c45029e453f5ab9b4b8aea1331729a",
+    "results/classification/validation_confusion_matrix.csv": "0d597cc555b0e3f27fc5c8d9bc78ee351f2ce20e46716f166dc63f0b4e9fa759",
+    "results/classification/validation_metrics.csv": "ec5e40c10881449f6119fc4d5a6674050b1c2e9703d687489c713c354a2abbee",
+    "results/classification/validation_normalized_confusion_matrix.csv": "2f750ad719d6949c7be74dbc93b73a6822f855b580bdc9a58d6ceae7fad52b30",
+    "results/classification/validation_predictions.csv": "3ca4b964ec43d22e7beb365efbf80d38ea999f0af775bf09c675517438377df6",
+    "results/enhancement/m3_enhancement/m3_coefficients.csv": "911de23f33cb14eebc44be07346d183f121460332893ff71ffa89f1b23eefbc7",
+    "results/enhancement/m3_enhancement/m3_common_eval_metrics.csv": "1047d2391f3863e3af36010d3175a50f63c9b0cab097de1111a1a288f5becd17",
+    "results/enhancement/m3_enhancement/m3_common_eval_predictions.csv": "c7a08059f421aafce27872f1509b1a54c81a6dbd2ee96e25fc5f90fec48cd3ed",
+    "results/enhancement/m3_enhancement/m3_ljung_box.csv": "0a891a9d3736c4d3074754d89d5a071ea7a569db0ac6de16145a253767b93c30",
+    "results/enhancement/m3_enhancement/m3_segment_metrics_test.csv": "c9820e25479b4d89a7e6856dce3d350e4fa9d8bafdbc34fd92974413d5eea2ff",
+    "results/enhancement/m3_enhancement/m3_selection_val.csv": "86927313bc89918f06741d496e16910098028c1ee2cbb9a098625d42e0f62c5f",
+    "results/enhancement/m3_enhancement/m3_test_metrics.csv": "7d26b1c50997af315103f9007f989e32eea0a96d2a51f2601fa248cb5a33b7d4",
+    "results/enhancement/m3_enhancement/m3_test_predictions.csv": "6a3546b6a8911fd3955a4d611ddb6447ce25fda2aba7e1e4ef387ab2e24e7326",
+    "results/regression/common_eval_metrics.csv": "04adf1aef24091c801018abe731eb23ca373e4b34a0a39fc4d7b04d2a1482e60",
+    "results/regression/common_eval_predictions_mlr.csv": "49ec681b094b7ad80cb04dc9d4733dc4f6653161f919ad0ec62ff7eeda6611dc",
+    "results/regression/reg_coef_stability_M2.csv": "8a61462fe741408b1cbaa52a57d5c80f05c91a2c7466fb0b0aef17a50de3247c",
+    "results/regression/reg_coefficients_M2.csv": "ff471caa58d02d0dbfd2f7a9d00f21b7864c9616c8eeaf1b1d46cf79f01190c5",
+    "results/regression/reg_exact_linear_dependencies.csv": "64e0b866bbe2f835f63a6f9e4f6b254a2d0d62b454650bd4f31abda37465bba1",
+    "results/regression/reg_ljung_box_M2.csv": "6c56747516f089ee68da454f5fcaf6bbe98fac8168dfc8599379880a4e3cae81",
+    "results/regression/reg_metrics.csv": "3ceeebb858a71ea6f58ef2f2ffc08d8e5e9eb28e6226ceb3c76532b381519d47",
+    "results/regression/reg_segment_metrics_test.csv": "010360a9a7827c62c183a087f9507cb72a6bfac430428a8781412950d0015027",
+    "results/regression/reg_test_predictions.csv": "9700f80b048ae900fe02622940862bade5082211d3e2f10b0deeca5c72b4a552",
+    "results/regression/reg_test_sensitivity_unscaled.csv": "f4873c01530cc572e5c371bfcba25d35fca9d4fd4047a340ba6dc535838a6e48",
+    "results/regression/reg_vif_M2.csv": "054137207a167b0cbc27133ca0814fcd93c9caef7de736b801b6ac00c49939c5",
+    "results/regression/reg_vif_with_dependent_features.csv": "0c02c87e06b75d51f22289fa6f14493ecc2a0e505bd78661ef2eeaa6268d2776",
+    "results/time_series/coefficients_AR.csv": "af8c7afc34c19783102134cf8c5a560480a03a4c80fd0948a80912d3372f676a",
+    "results/time_series/coefficients_ARIMA.csv": "489d08001396f31d342bfb597cfcb5c068af1084268d799e6f280953eafef47b",
+    "results/time_series/comparison_with_A.csv": "f4a8fd505c67a92d7315ea4037df86a068b486f7e62b3f94655f3dd92d4d9d1c",
+    "results/time_series/final_model_parameters.json": "dd013ae0714d383f73c26cef37b06d4140548777bc4eb1d022802ed5bde1b470",
+    "results/time_series/forecast_details.csv": "7fe0de5f2fa048fa52b84d4d3b5a85d21929614b111e7391e093c4a710b331a4",
+    "results/time_series/innovations_AR.csv": "3e49649b8e8e8e7f0c4e6fa92b896124dc6aeed72289e55bf87fe37cb2dfde4b",
+    "results/time_series/innovations_ARIMA.csv": "c84dfa4c6de6c4d4f72225618c68ffd572229f4aa9098965975d8b2cc470f2bb",
+    "results/time_series/interval_coverage_test.csv": "0e2706510f6a3ef9d4b9389032e9c679f9f67732ae529b1a7bb78cc6fbfaae7a",
+    "results/time_series/metrics.csv": "109aec165b0da7ca1fac8632f0ec1d777004e8ba637ed6b2556a3ab5c3c6886d",
+    "results/time_series/missing_policy_sensitivity.csv": "7619d69a1ed3d9c84d7e9181608d5b8c735254b18baafae02069d2b5593d4a1d",
+    "results/time_series/parameter_search_validation.csv": "8d29eb82f6d05a5e75774267b8e094f2ccc78963c68cfc589b67c0342398443f",
+    "results/time_series/predictions_test.csv": "4db074a2e2859a9137194947ff516f6b833362a73d022efc80bfd598ec698025",
+    "results/time_series/predictions_test_common745.csv": "3f2dc2bfb4153158e9b033866a7af8ff82b234faa1b51215d6e1453a06f10f64",
+    "results/time_series/predictions_val.csv": "851c2d335bdd653c91aa51850309fbc24ca8c2a4e61c8086e1dac1f3c608c5ab",
+    "results/time_series/predictions_val_test.csv": "c15f0c3f050132435f84286404b32633a709bae935b1193af2a5e2a1fc39b981",
+    "results/time_series/residual_ljung_box.csv": "78ce891b75627e4087f05ce833a51068bac97d5d18024ac5bd306d3439b613d2",
+    "results/time_series/segment_metrics_test_common.csv": "3de41d978f109b22fe5c054693397380348cce319c8686d670e9e138ac5506c4",
+    "results/time_series/selected_models.json": "8e597f170b1fbd43b4c230cc20aca729c0a50e90c6d7eb16c5bde683c35cf4d9",
+    "results/time_series/stationarity_tests_train.csv": "ae8fad97856319b5fd24d3b855c73452df24c5e3de74643c18da34fa403de44d",
+    "src/__init__.py": "1d9dcc65bb3292548d45c12abaab9138215ce7af75d86e4513975feaff957398",
+    "src/classification/__init__.py": "fc9e32386c60f596333a32528f61e3ee66681e414197eaec04632f22d99c231f",
+    "src/classification/additional_analysis.py": "c8d07b79a943b097606ec31b43e6a283bd7a670474e40ed1b341305756907562",
+    "src/classification/data_preprocessing.py": "13fdcff651cc938312b6f46bcdd974c857c09cea288a51870fcdfde6d3ac525a",
+    "src/classification/evaluation.py": "15a51b7586e321ace8d5416a69d7dcd5cd27ec0aad90e25773a6d4e158fbe12b",
+    "src/classification/exploratory_analysis.py": "88c8b4eb8c436e4e2a6ce6e7dd9a385db9882ecc3718138263a6ccdfa237ae5e",
+    "src/classification/fisher_lda.py": "f3d60e558de8debd8ce567935ee237195a09ee94abc236e55e250237bdb97f55",
+    "src/classification/generate_report_figures.py": "2a97cb9d0560544a827cc1f544ce227188a2fb4f4991cf06041c6dfbc3e574ac",
+    "src/classification/lda_supplementary_analysis.py": "a4a03057dc61188446711a039f5df49fe7074bf4e46bc0597b0dc3394a4b34a4",
+    "src/classification/main.py": "ea0659f7eced59f16cd90eca6c6d85e72a89b9fff98611ed62470df7daed81d8",
+    "src/classification/plot_style.py": "f9e114243ba11c71d5800b54ac35fed273c9dbcbd1958533f126658964879a9f",
+    "src/enhancement/__init__.py": "b6ec2e0a5be5348a337e91e8df5b0546754adeac1011c38251b5d10b396d1845",
+    "src/enhancement/baseline_integration.py": "791f96c3c1ea06c4f9d47598e7f11cad9cc716d76b8db0f7813381a2c74ffc0b",
+    "src/enhancement/conditional_regression.py": "ccb492b0e057908ae49551d33d97c9e6c7d550b19114cc5cc328620b139de696",
+    "src/enhancement/config.py": "7b8ae76adc6571591acd3dc81b6f1262eb76139da00549eb66c51363b2e856a5",
+    "src/enhancement/data_loading.py": "d8e00303dde403a07d7ab0191db746364f9c23f83d2d7dc5d4adbad49511d46c",
+    "src/enhancement/evaluation.py": "431b3dd83185ee2456019c669abea0301ceee9ba3debdfdf5685ca298dd0f1d1",
+    "src/enhancement/forecast_combination.py": "2bb349a0280af928bdfec697f9861c9613c918a5f690eb51c9e1c2252cfd9d5c",
+    "src/enhancement/lda_enhancement.py": "f8ee829e8af846f3e660d34168e644d081ea696b0ed4259e81edfd58d19df956",
+    "src/enhancement/m3_enhancement.py": "d75fd5d238fae7b57cdfe2ed7365b29e4db74222d3d51db68d40bf44e570fb2e",
+    "src/enhancement/protocol.json": "6b603c3c8d2516ad0ec49db2aa878d17b236f6a8e4d6dda226727c09a3a4fc5c",
+    "src/enhancement/regularised_regression.py": "0b093c5d1414f0185f7ab6b443e81d8ef43d303934605bc8801349ed76641255",
+    "src/enhancement/residual_correction.py": "2022e178b69f9e4f10c45f8997ffca1bf560ed36b3c9e806166e38fffef776d3",
+    "src/enhancement/run.py": "b9e324d8dbadce0b5837fe5710197eb2d62fd7ca8dce621c5850b6fe4ef7c2b6",
+    "src/evaluation/__init__.py": "4347cf24447dad1297aa21a3706d705dd9844e86a5a302dff6c30d056dd43e0d",
+    "src/evaluation/common_eval.py": "9ff94fea98a174b7155d23102d9db8d7e3c8bb924c41a8710d7307820c33c7e1",
+    "src/evaluation/final_comparison.py": "b4d2cc07075f052b482748360a77ddbcd5888f88e51b925e5c7e7058ef4051d3",
+    "src/evaluation/plot_style.py": "24b8cc074eefbf37b22515fa11964a5bf32f5af0387b9bac1543464d947ad364",
+    "src/plot_style.py": "1f4645420b2f9fec656d6492b06fbac1025cea002b94cb5833891197c3832e8e",
+    "src/preprocessing/__init__.py": "a549688a4a02ca1c014b258ae8a487c57f7665b4493c1ccf063cd43a18dbf37a",
+    "src/preprocessing/diagnostics.py": "c6752e6b236ea2c6b97aa89cc01479550aa6f95b4073343fa193d9bf15eeaa36",
+    "src/preprocessing/hampel_sensitivity.py": "dbb21c766dd48c0ae6ceff718a2c1cf034ef7be90f80e3d6b5784fff6ba8cb60",
+    "src/preprocessing/preprocess.py": "ab5c60ce4d45a6d5f78fab4b1ed7218a43e7cc95af2d1cfed031449de4c47808",
+    "src/regression/__init__.py": "fce4888395ea35637a258bd95923a6ec50d50ac34e56ef6ce19920981ace944a",
+    "src/regression/regression.py": "c195db26c27dcc07eb6555844b09818e7328f21d69ef8e98ebed417a3bcaab95",
+    "src/time_series/__init__.py": "817a20431bda8ba611560da24b352b3fa1919967d99d94a00b834724000a50eb",
+    "src/time_series/evaluation.py": "bef561f7e4d9e2f454c511b6da9f7e46b0a169b71d92bb273014aefdb7af0f74",
+    "src/time_series/models.py": "c2031b58df0472f9c1499aba25712c18ff4278867b231e60acfad96a133695dc",
+    "src/time_series/plots.py": "2e1f9374c998b901d90bb344914ab7ae04d8d4b20b49fb885865322ed19502a6",
+    "src/time_series/run_b.py": "496a28befa80a8d2457a7dfecc554ef5e64da4f19eb5fb23e44f9912f822f1c9",
+    "src/time_series/test_guards.py": "be71f0557c4bdc3acaf87afa1a75f14986d99cd6ffad7f0d581ab0509be4aae3"
+  },
+  "M6": {
+    "fixed": {
+      "M6-Equal": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "M6-AR": [
+        0.9045613663731598,
+        0.09543863362684026,
+        0.0
+      ]
+    },
+    "local": {
+      "AM peak": [
+        0.9045613606930852,
+        0.09543863930691474,
+        1.150901405933795e-19
+      ],
+      "PM peak": [
+        0.9506496542192117,
+        3.144186300207963e-18,
+        0.049350345780788396
+      ],
+      "Off-peak": [
+        0.9063360572994479,
+        0.0936639427005522,
+        0.0
+      ],
+      "Off-day": [
+        0.6644112768107024,
+        0.3355887231892975,
+        0.0
+      ]
+    }
+  },
+  "LDA": {
+    "primary": "C6-Local",
+    "probability": "C4-0.25",
+    "models": {
+      "C2-U-0.01": {
+        "fields": [
+          "flow_t0",
+          "flow_lag1",
+          "flow_lag2",
+          "flow_prev15",
+          "flow_last60_avg15",
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "occ_last15",
+          "up_flow_last15",
+          "up_speed_t0",
+          "up_occ_t0",
+          "down_flow_last15",
+          "down_speed_t0",
+          "down_occ_t0",
+          "tod_sin1",
+          "tod_cos1",
+          "dow",
+          "is_holiday",
+          "is_rain"
+        ],
+        "thresholds": [
+          0.01,
+          0.01
+        ]
+      },
+      "C2-S-0.005-0.95": {
+        "fields": [
+          "flow_t0",
+          "flow_lag1",
+          "flow_lag2",
+          "flow_prev15",
+          "flow_last60_avg15",
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "occ_last15",
+          "up_flow_last15",
+          "up_speed_t0",
+          "up_occ_t0",
+          "down_flow_last15",
+          "down_speed_t0",
+          "down_occ_t0",
+          "tod_sin1",
+          "tod_cos1",
+          "dow",
+          "is_holiday",
+          "is_rain"
+        ],
+        "thresholds": [
+          0.005,
+          0.95
+        ]
+      },
+      "C3-Both": {
+        "fields": [
+          "flow_t0",
+          "flow_lag1",
+          "flow_lag2",
+          "flow_prev15",
+          "flow_last60_avg15",
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "occ_last15",
+          "up_flow_last15",
+          "up_speed_t0",
+          "up_occ_t0",
+          "down_flow_last15",
+          "down_speed_t0",
+          "down_occ_t0",
+          "tod_sin1",
+          "tod_cos1",
+          "dow",
+          "is_holiday",
+          "is_rain",
+          "dv15",
+          "dv30",
+          "accel",
+          "sd30",
+          "docc15",
+          "up_dv15",
+          "down_dv15",
+          "shock_gap",
+          "speed_occ"
+        ],
+        "conditional": false
+      },
+      "C4-0.25": {
+        "fields": [
+          "flow_t0",
+          "flow_lag1",
+          "flow_lag2",
+          "flow_prev15",
+          "flow_last60_avg15",
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "occ_last15",
+          "up_flow_last15",
+          "up_speed_t0",
+          "up_occ_t0",
+          "down_flow_last15",
+          "down_speed_t0",
+          "down_occ_t0",
+          "tod_sin1",
+          "tod_cos1",
+          "dow",
+          "is_holiday",
+          "is_rain"
+        ],
+        "lambda": 0.25
+      },
+      "C5": {
+        "fields": [
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "up_speed_t0",
+          "down_speed_t0",
+          "flow_t0"
+        ],
+        "conditional": true
+      },
+      "C6-Local": {
+        "fields": [
+          "speed_t0",
+          "speed_last15",
+          "occ_t0",
+          "up_speed_t0",
+          "down_speed_t0",
+          "flow_t0",
+          "dv15",
+          "sd30",
+          "down_dv15"
+        ],
+        "conditional": true
+      }
+    }
+  },
+  "M4": 2,
+  "M5": {
+    "M5-1": [
+      "M5-1",
+      0
+    ],
+    "M5-2": [
+      "M5-2",
+      0
+    ],
+    "M5-3": [
+      "M5-3",
+      0
+    ],
+    "M5-4": [
+      "M5-4",
+      0
+    ],
+    "M5-4-R100": [
+      "M5-4",
+      100
+    ]
+  },
+  "regularisation": {
+    "M2-Lasso-1": [
+      "M2",
+      "Lasso",
+      1
+    ],
+    "M2-Ridge-0.1": [
+      "M2",
+      "Ridge",
+      0.1
+    ],
+    "M3-Ridge-0.1": [
+      "M3",
+      "Ridge",
+      0.1
+    ]
+  },
+  "flow": [
+    "M4-AR2",
+    "M5-1",
+    "M5-2",
+    "M5-3",
+    "M5-4",
+    "M5-4-R100",
+    "M2-Lasso-1",
+    "M2-Ridge-0.1",
+    "M3-Ridge-0.1",
+    "M6-Equal",
+    "M6-AR",
+    "M6-Adaptive"
+  ],
+  "primary_flow": "M4-AR2"
+}
